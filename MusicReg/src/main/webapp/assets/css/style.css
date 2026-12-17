@@ -1,0 +1,65 @@
+@charset "UTF-8";
+
+.site-footer {
+    width: 100%;
+    margin-top: 1rem;
+}
+
+.main-container {
+  margin-bottom: 20px;
+}
+
+.float-right{
+    float: right;
+}
+
+.song-card {
+    cursor: pointer;
+    transition: transform 0.2s, box-shadow 0.2s;
+    height: 100%;
+}
+
+.song-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+
+.card-title {
+    color: #007bff;
+    font-weight: bold;
+}
+
+.card-text {
+    font-size: 0.9rem;
+}
+
+.reproductor {
+    position: fixed;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 280px;
+    box-sizing: border-box;
+    padding: 6px;
+    display: none;
+}
+
+#reproductor {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+}
+
+#playButton {
+    width: 100%;
+}
+
+/*  modifica el ancho de la modal de acercaDe */
+.anchoAcercaDeDialog{
+    max-width: 80vw;   /* anchura */
+	width: 80vw;
+	height: 60vh;    /* Altura */
+    padding: 10px;
+    margin-top: 100px;
+}
+    
